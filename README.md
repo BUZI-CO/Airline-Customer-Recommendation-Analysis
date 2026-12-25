@@ -21,7 +21,7 @@ Generated a synthetic dataset of 100,000 airline customer
 reviews containing passenger characteristics, service
 ratings, and customer recommendation outcomes.
 
-<img width="959" height="548" alt="Screenshot 2026-11-27 035543" src="https://github.com/user-attachments/assets/99a9c924-b2ba-446c-af59-9d89b27fb59c" />
+<img width="959" height="548" alt="Screenshot 2026-11-27 035543" src="https://github.com/user-attachments/assets/fdba8a36-7366-4f1a-a344-d32144b2de81" />
 
 ---
 
@@ -31,7 +31,7 @@ Examined the dataset and its variables to establish
 their suitability for predictive modeling, using
 customer recommendation as the target variable.
 
-<img width="911" height="418" alt="Screenshot 2026-11-27 040552" src="https://github.com/user-attachments/assets/b9774d7b-a760-4911-a947-0017aadbe0e5" />
+<img width="911" height="418" alt="Screenshot 2026-11-27 040552" src="https://github.com/user-attachments/assets/0c67adf8-4367-4767-a440-b063b5ddcbf6" />
 
 ---
 
@@ -41,21 +41,21 @@ Developed eight predictive modeling pipelines in SAS Viya
 Model Studio using logistic regression, decision trees and gradient boosting to predict whether
 a passenger would recommend the airline.
 
-<img width="957" height="507" alt="Screenshot 2026-12-12 185434" src="https://github.com/user-attachments/assets/0328c18a-5f40-4846-a3ce-e44d81577c47" />
+<img width="959" height="504" alt="Screenshot 2026-12-12 185658" src="https://github.com/user-attachments/assets/5f389cff-d67a-40fa-9b82-c5bab06fa575" />
 
-<img width="959" height="506" alt="Screenshot 2026-12-12 185449" src="https://github.com/user-attachments/assets/dd270dba-5514-4852-a93c-a6c2bc995787" />
+<img width="959" height="505" alt="Screenshot 2026-12-12 185639" src="https://github.com/user-attachments/assets/8b09726c-ca4c-4be7-96b1-87d19b530803" />
 
-<img width="958" height="504" alt="Screenshot 2026-12-12 185504" src="https://github.com/user-attachments/assets/ac53d861-55fe-489b-b631-5b957bcb9300" />
+<img width="958" height="503" alt="Screenshot 2026-12-12 185616" src="https://github.com/user-attachments/assets/0951b6fe-dc5f-43c9-bb17-02171a2bf221" />
 
-<img width="959" height="506" alt="Screenshot 2026-12-12 185524" src="https://github.com/user-attachments/assets/02bfffad-93d7-44c5-97e8-c291c3126c2c" />
+<img width="959" height="504" alt="Screenshot 2026-12-12 185549" src="https://github.com/user-attachments/assets/e7992ae5-5078-4a94-9f54-b5c5ded704f2" />
 
-<img width="959" height="504" alt="Screenshot 2026-12-12 185549" src="https://github.com/user-attachments/assets/7155b998-4d29-4d21-b9a4-b96735c30027" />
+<img width="959" height="506" alt="Screenshot 2026-12-12 185524" src="https://github.com/user-attachments/assets/87a98ed4-f01e-46ca-afda-855f301b4568" />
 
-<img width="958" height="503" alt="Screenshot 2026-12-12 185616" src="https://github.com/user-attachments/assets/916728d1-2a37-4cd2-b38e-87f072ace62e" />
+<img width="958" height="504" alt="Screenshot 2026-12-12 185504" src="https://github.com/user-attachments/assets/6f440cd5-b5b7-443f-97ce-48540903ff02" />
 
-<img width="959" height="505" alt="Screenshot 2026-12-12 185639" src="https://github.com/user-attachments/assets/517d4bbf-1685-4562-9e9e-fadc3d9935eb" />
+<img width="959" height="506" alt="Screenshot 2026-12-12 185449" src="https://github.com/user-attachments/assets/97e3fc2e-48e5-4314-b4f8-ad23ec3ad4da" />
 
-<img width="959" height="504" alt="Screenshot 2026-12-12 185658" src="https://github.com/user-attachments/assets/a7c1bdf7-7776-41df-ad3c-75e9aa2ef683" />
+<img width="957" height="507" alt="Screenshot 2026-12-12 185434" src="https://github.com/user-attachments/assets/a7188e16-672d-4adf-8560-79abc2d3a9d4" />
 
 ---
 
@@ -72,7 +72,7 @@ The selected model achieved the following results:
 | Misclassification Rate | 2.9% |
 | KS Statistic | 0.9315 |
 
-<img width="957" height="509" alt="Screenshot 2026-12-12 181621" src="https://github.com/user-attachments/assets/4457e688-c676-4c74-b6ad-f11bfa3f17fb" />
+<img width="959" height="504" alt="Screenshot 2026-12-12 151009" src="https://github.com/user-attachments/assets/da6789ca-6db5-4c10-88e4-c8265747b2ed" />
 
 ---
 
@@ -83,15 +83,15 @@ customer recommendation decisions, providing insights
 into potential opportunities for improving the
 passenger experience.
 
-<img width="910" height="455" alt="Screenshot 2026-12-12 153556" src="https://github.com/user-attachments/assets/adf70eb1-922a-424d-b296-257b75f28e70" />
+<img width="910" height="455" alt="Screenshot 2026-12-12 153556" src="https://github.com/user-attachments/assets/defcb671-958c-4b89-891c-58570d3a079a" />
 
-<img width="910" height="457" alt="Screenshot 2026-12-12 153629" src="https://github.com/user-attachments/assets/739f5b54-44a1-4a84-ac01-e2ac052c1855" />
+<img width="910" height="457" alt="Screenshot 2026-12-12 153629" src="https://github.com/user-attachments/assets/bede79ab-1010-4ae0-8196-7fc5f848ed15" />
 
-<img width="910" height="458" alt="Screenshot 2026-12-12 153702" src="https://github.com/user-attachments/assets/a4c14a2c-8010-47ac-bde5-47ac72f1c827" />
+<img width="910" height="458" alt="Screenshot 2026-12-12 153702" src="https://github.com/user-attachments/assets/7d7a0bea-0334-4000-ad12-348923c4dbf8" />
 
-<img width="908" height="455" alt="Screenshot 2026-12-12 153726" src="https://github.com/user-attachments/assets/33b41b25-481b-4fc6-a49b-a595476c308a" />
+<img width="908" height="455" alt="Screenshot 2026-12-12 153726" src="https://github.com/user-attachments/assets/7ce92d1f-bcba-461f-8c5e-285b4390f2eb" />
 
-<img width="910" height="457" alt="Screenshot 2026-12-12 153751" src="https://github.com/user-attachments/assets/7c7d1719-cd82-4238-80eb-da4b52f12512" />
+<img width="910" height="457" alt="Screenshot 2026-12-12 153751" src="https://github.com/user-attachments/assets/81223b96-33a0-48a2-98e8-16231e3b39a8" />
 
 ---
 
@@ -101,15 +101,15 @@ Interpreted the selected model's results to translate
 predictive insights into potential business
 recommendations for airline management.
 
-<img width="846" height="306" alt="Screenshot 2026-12-12 185904" src="https://github.com/user-attachments/assets/80c5f2ca-a6b1-4d11-86c8-8ba7d8901445" />
+<img width="846" height="306" alt="Screenshot 2026-12-12 185904" src="https://github.com/user-attachments/assets/f8e4b6b0-6224-496a-91eb-4385baeab5ab" />
 
-<img width="848" height="306" alt="Screenshot 2026-12-12 185925" src="https://github.com/user-attachments/assets/66f71ac4-1368-477f-8378-47946eb6c329" />
+<img width="848" height="306" alt="Screenshot 2026-12-12 185925" src="https://github.com/user-attachments/assets/847c4436-96d1-47f8-9b26-448577ca08c3" />
 
-<img width="847" height="307" alt="Screenshot 2026-12-12 185946" src="https://github.com/user-attachments/assets/e8a7228d-4002-4e30-8953-b62431039afd" />
+<img width="847" height="307" alt="Screenshot 2026-12-12 185946" src="https://github.com/user-attachments/assets/64d53ca8-d9d7-448f-840b-f729efcf4ec0" />
 
-<img width="846" height="306" alt="Screenshot 2026-12-12 190015" src="https://github.com/user-attachments/assets/615740ed-c6b7-4c47-9b90-747ada290fa8" />
+<img width="846" height="306" alt="Screenshot 2026-12-12 190015" src="https://github.com/user-attachments/assets/50d7892d-8a0f-47a8-9629-296e92f5ed6a" />
 
-<img width="846" height="307" alt="Screenshot 2026-12-12 190033" src="https://github.com/user-attachments/assets/70238a52-5f53-4ae5-a9ec-5b3dab40551d" />
+<img width="846" height="307" alt="Screenshot 2026-12-12 190033" src="https://github.com/user-attachments/assets/5f06035a-c2fa-46ef-9875-6a999d48868f" />
 
 [score_code_Gradient Boosting (2).zip](https://github.com/user-attachments/files/36257564/score_code_Gradient.Boosting.2.zip)
 
